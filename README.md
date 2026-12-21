@@ -14,9 +14,10 @@ MSc Data Science (University of South Wales, 2024) · BSc Statistics (University
 
 ## Featured work
 
-- **[Wazobia Compare](https://wazobiacompare.lovable.app)** — live remittance price aggregator I built: 23 providers compared GBP→NGN on recipient amount, rate, fee, payout method and speed, with 14-day rate history
+- **[Wazobia Compare](https://wazobiacompare.lovable.app)** — live remittance price aggregator I built: 51 currency corridors compared on recipient amount, rate, fee, payout method and speed, with 14-day rate history
 - **[Cyclistic Bike-Share Analysis](https://github.com/Sijibomi0909/Cyclistic-bike-share-analysis)** — SQL + R; millions of trips, commuter vs leisure patterns, membership-conversion recommendations
 - **[Bellabeat Wellness Analysis](https://github.com/Sijibomi0909/bellabeat-wellness-analysis)** — SQL + R; activity/sleep behaviour and segmented product recommendations
+- **MSc project — Genetic-algorithm book recommender (Python/DEAP)** — built recommender on Goodreads data; fitness combined author, rating, language and book-length match, improving maximum fitness from 5.16 to 25.89 over 100 generations
 - **[COVID-19 Global Analysis](https://github.com/Sijibomi0909/covid19-global-analysis)** — Python; 300,000+ rows, trend and vaccination visualisations
 
 ## Tools
